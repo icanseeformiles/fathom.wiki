@@ -21,13 +21,13 @@ See: Fathom.learn() function
 
 Sometimes it is helpful or desirable to visually see clusters and their relationship to one another. Are they close to each other? Are they loose or tightly packed? Are some large and some small?
 
-The clustering process describes each subject and fact in many dimensions which makes them difficult to visualize. This functionality
+The clustering process describes each subject and fact in many dimensions which makes them difficult to visualize. This functionality reduces multi-dimensional vectors down to two x and y values that can be used to plot them in a graph.
+
+An interesting byproduct of the process is that, not only can we get clusters of the subjects (e.g. customers), we can also do the same with the facts (e.g. grocery products they buy). In this way we can see which products are more likely to be purchased together.
+
+See: Fathom.generate_subject_xy(); Fathom.generate_fact_xy()
 
 ## Describe
 
-
-
-
-
-
+Mathematical clustering algorithms generate groups labeled with an arbitrary number (e.g. zero through four). In order to give these clusters friendly, human-readable names (e.g. buffet eater), these functions provide data that show which facts are more common to a cluster of subjects (compared to the other clusters), and which facts are less common. By reading these metrics, you can assign a friendly, understandable name.
 
