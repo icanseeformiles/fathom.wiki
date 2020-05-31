@@ -13,9 +13,15 @@ This library provides functions for three major activities: Cluster, Plot, Descr
 
 ## Cluster
 
-Given a set of true facts about a set of subjects (e.g. customers), a set of numeric values (embeddings) can be built about all subjects and all facts in the data set. Those numeric values can be used to mathematically cluster all subjects into a given number of clusters/groups/segments based on the facts known about each of those subjects. The set of facts can then also be used to describe those groups in the language of the known facts. For examples, these customers buy far more organic food and far less packaged/frozen food than other customers.
+Given a set of true facts about a set of subjects (e.g. customers), a set of numeric values (embeddings) are built about all subjects and all facts in the data set. Those numeric values can be used to mathematically cluster all subjects into a given number of clusters/groups/segments based on the facts known about each of those subjects. The set of facts can then also be used to describe those groups in the language of the known facts. For examples, these customers buy far more organic food and far less packaged/frozen food than other customers.
+
+See: Fathom.learn() function
 
 ## Plot
+
+Sometimes it is helpful or desirable to visually see clusters and their relationship to one another. Are they close to each other? Are they loose or tightly packed? Are some large and some small?
+
+The clustering process describes each subject and fact in many dimensions which makes them difficult to visualize. This functionality
 
 ## Describe
 
